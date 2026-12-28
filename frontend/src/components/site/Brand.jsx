@@ -1,4 +1,4 @@
-export const LogoMark = ({ className = "h-10 w-10", ring = "#264A42", letter = "#172924", fill = "none" }) => (
+export const LogoMark = ({ className = "h-10 w-10", ring = "#1F4E4A", letter = "#17302E", fill = "none" }) => (
   <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
     <circle cx="32" cy="32" r="28" fill={fill} stroke={ring} strokeWidth="4" />
     <text

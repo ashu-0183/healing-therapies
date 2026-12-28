@@ -39,7 +39,7 @@ export const Stories = () => (
               <span className="h-px w-10 bg-sage/50" /> Published only with the client's consent
             </div>
             <svg className="pointer-events-none absolute -bottom-24 -right-24 h-72 w-72" viewBox="0 0 200 200" aria-hidden="true">
-              <circle cx="100" cy="100" r="80" fill="none" stroke="#2F6A5F" strokeWidth="14" strokeOpacity="0.5" />
+              <circle cx="100" cy="100" r="80" fill="none" stroke="#1F4E4A" strokeWidth="14" />
             </svg>
           </div>
         </Reveal>

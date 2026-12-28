@@ -9,7 +9,7 @@ const Portrait = () => {
   const ref = useRef(null);
   const x = useMotionValue(50);
   const y = useMotionValue(40);
-  const light = useMotionTemplate`radial-gradient(420px circle at ${x}% ${y}%, rgba(250,246,240,0.55), transparent 60%)`;
+  const light = useMotionTemplate`radial-gradient(420px circle at ${x}% ${y}%, rgba(242,239,234,0.55), transparent 60%)`;
   const onMove = (e) => {
     const r = ref.current.getBoundingClientRect();
     x.set(((e.clientX - r.left) / r.width) * 100);
@@ -24,7 +24,7 @@ const Portrait = () => {
       whileInView={{ clipPath: "inset(0% 0% 0% 0% round 999px 999px 32px 32px)", opacity: 1 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 1.4, ease: EASE }}
-      className="relative aspect-[4/5] w-full overflow-hidden rounded-t-full rounded-b-[32px] bg-[#DCD6C8]"
+      className="relative aspect-[4/5] w-full overflow-hidden rounded-t-full rounded-b-[32px] bg-[#DCE1DD]"
     >
       {PROFILE.portrait ? (
         <img src={PROFILE.portrait} alt="Namrata, Trainer, Therapist and Transformational Coach" className="h-full w-full object-cover" />

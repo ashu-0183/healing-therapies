@@ -22,7 +22,7 @@ export const Intro = ({ onDone }) => {
             cy="60"
             r="52"
             fill="none"
-            stroke="#2F6A5F"
+            stroke="#1F4E4A"
             strokeWidth="6"
             initial={{ pathLength: 0, rotate: -90 }}
             animate={{ pathLength: 1 }}
@@ -35,7 +35,7 @@ export const Intro = ({ onDone }) => {
             textAnchor="middle"
             fontFamily="'Cormorant Garamond', serif"
             fontSize="56"
-            fill="#FAF6F0"
+            fill="#F2EFEA"
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.35, ease: EASE }}

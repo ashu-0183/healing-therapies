@@ -3,8 +3,8 @@ import { MARQUEE } from "@/content/site";
 
 const Glyph = () => (
   <svg viewBox="0 0 40 40" className="mx-8 h-7 w-7 shrink-0 sm:mx-12 sm:h-9 sm:w-9" aria-hidden="true">
-    <circle cx="20" cy="20" r="16" fill="none" stroke="#2F6A5F" strokeWidth="2.5" />
-    <circle cx="20" cy="20" r="3" fill="#C59B27" />
+    <circle cx="20" cy="20" r="16" fill="none" stroke="#1F4E4A" strokeWidth="2.5" />
+    <circle cx="20" cy="20" r="3" fill="#17302E" />
   </svg>
 );
 

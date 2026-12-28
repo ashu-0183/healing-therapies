@@ -18,7 +18,7 @@ const MapSlot = () =>
     <div className="relative flex h-full items-center justify-center">
       <svg className="absolute inset-0 h-full w-full" viewBox="0 0 400 220" preserveAspectRatio="none" aria-hidden="true">
         {[0, 1, 2, 3, 4, 5, 6].map((i) => (
-          <path key={i} d={`M-20 ${30 + i * 28} C 80 ${10 + i * 28}, 160 ${60 + i * 28}, 240 ${30 + i * 28} S 380 ${10 + i * 28}, 420 ${40 + i * 28}`} fill="none" stroke="#264A42" strokeOpacity="0.18" />
+          <path key={i} d={`M-20 ${30 + i * 28} C 80 ${10 + i * 28}, 160 ${60 + i * 28}, 240 ${30 + i * 28} S 380 ${10 + i * 28}, 420 ${40 + i * 28}`} fill="none" stroke="#1F4E4A" strokeOpacity="0.18" />
         ))}
       </svg>
       <div className="relative flex flex-col items-center text-center">

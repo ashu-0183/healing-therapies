@@ -18,12 +18,12 @@ const fade = {
 
 const RotatingBadge = () => (
   <div className="absolute left-3 bottom-10 z-20 h-28 w-28 sm:-left-10 sm:h-36 sm:w-36" data-testid="hero-rotating-badge">
-    <div className="absolute inset-0 rounded-full bg-forest shadow-[0_20px_50px_-20px_rgba(23,41,36,0.6)]" />
+    <div className="absolute inset-0 rounded-full bg-forest shadow-[0_20px_50px_-20px_rgba(23,48,46,0.6)] ring-[5px] ring-inset ring-teal" />
     <svg viewBox="0 0 200 200" className="absolute inset-0 animate-[spin_26s_linear_infinite]">
       <defs>
         <path id="badge-circle" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0" />
       </defs>
-      <text fill="#D8E2DC" fontSize="13" fontFamily="'JetBrains Mono', monospace" textLength="470" lengthAdjust="spacing">
+      <text fill="#CFD8D5" fontSize="13" fontFamily="'JetBrains Mono', monospace" textLength="470" lengthAdjust="spacing">
         <textPath href="#badge-circle" textLength="470" lengthAdjust="spacing">YEARS OF EXPERIENCE · NLP · REIKI · </textPath>
       </text>
     </svg>
@@ -70,7 +70,7 @@ const HeroVisual = ({ ready }) => {
           style={{ y: imgY, scale: 1.18 }}
           className="h-full w-full object-cover object-[70%_center]"
         />
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_70%_30%,rgba(250,246,240,0.0),rgba(23,41,36,0.35))]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_70%_30%,rgba(242,239,234,0.0),rgba(23,48,46,0.38))]" />
         <div className="absolute inset-x-6 bottom-6 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.22em] text-ivory" style={{ transform: "translateZ(40px)" }}>
           <span>Online</span>
           <span className="h-px flex-1 mx-3 bg-ivory/50" />
@@ -90,7 +90,7 @@ export const Hero = ({ ready }) => {
     <section id="top" data-testid="hero-section" className="relative overflow-hidden bg-ivory pt-28 lg:pt-32">
       <svg className="pointer-events-none absolute -right-40 -top-24 h-[900px] w-[900px] animate-[spin_120s_linear_infinite] opacity-[0.5]" viewBox="0 0 900 900" aria-hidden="true">
         {[430, 360, 290, 220].map((r) => (
-          <circle key={r} cx="450" cy="450" r={r} fill="none" stroke="#264A42" strokeOpacity="0.12" strokeWidth="1" strokeDasharray={r === 360 ? "2 10" : "0"} />
+          <circle key={r} cx="450" cy="450" r={r} fill="none" stroke="#1F4E4A" strokeOpacity="0.14" strokeWidth="1" strokeDasharray={r === 360 ? "2 10" : "0"} />
         ))}
       </svg>
       <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 gap-14 px-5 pb-16 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:px-12 lg:pb-20">

@@ -11,7 +11,7 @@ export const Process = () => {
   return (
     <section id="process" data-testid="process-section" className="relative overflow-hidden bg-forest py-24 text-ivory lg:py-36">
       <svg className="pointer-events-none absolute -bottom-64 -left-48 h-[720px] w-[720px] opacity-60" viewBox="0 0 720 720" aria-hidden="true">
-        <circle cx="360" cy="360" r="320" fill="none" stroke="#2F6A5F" strokeWidth="26" strokeOpacity="0.35" />
+        <circle cx="360" cy="360" r="320" fill="none" stroke="#1F4E4A" strokeWidth="26" strokeOpacity="0.6" />
       </svg>
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
@@ -34,7 +34,7 @@ export const Process = () => {
           <ol className="relative grid grid-cols-1 gap-12 lg:grid-cols-4 lg:gap-10">
             {STEPS.map((s, i) => (
               <Reveal key={s.title} delay={i * 0.12} data-testid={`process-step-${i + 1}`} className="relative pl-16 lg:pl-0">
-                <span className="absolute left-0 top-0 flex h-12 w-12 items-center justify-center rounded-full border-[3px] border-[#2F6A5F] bg-forest font-serif text-xl lg:relative">
+                <span className="absolute left-0 top-0 flex h-12 w-12 items-center justify-center rounded-full border-[3px] border-teal bg-forest font-serif text-xl lg:relative">
                   {i + 1}
                 </span>
                 <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sage lg:mt-8">Step {i + 1}</p>

@@ -7,7 +7,7 @@ const ICONS = [Compass, UserRound, Briefcase, Tv, Layers, MonitorSmartphone, Shi
 
 const Certificate = ({ c, i }) => (
   <Reveal delay={i * 0.12} data-testid={`certificate-slot-${c.id}`} className={`group ${i ? "sm:mt-12" : ""}`}>
-    <div className="relative aspect-[3/4] overflow-hidden rounded-[6px] bg-[#FFFDF9] p-3 shadow-[0_30px_60px_-30px_rgba(23,41,36,0.45)] transition-transform duration-700 ease-out-expo group-hover:-translate-y-2 group-hover:-rotate-1">
+    <div className="relative aspect-[3/4] overflow-hidden rounded-[6px] bg-[#F8F6F2] p-3 shadow-[0_30px_60px_-30px_rgba(23,48,46,0.45)] transition-transform duration-700 ease-out-expo group-hover:-translate-y-2 group-hover:-rotate-1">
       {c.image ? (
         <img src={c.image} alt={c.title} className="h-full w-full object-contain" />
       ) : (

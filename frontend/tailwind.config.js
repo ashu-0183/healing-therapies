@@ -20,14 +20,13 @@ module.exports = {
         sm: 'calc(var(--radius) - 4px)'
       },
       colors: {
-        forest: '#172924',
-        teal: '#264A42',
-        ivory: '#FAF6F0',
-        stone: '#EAE7DF',
-        sage: '#D8E2DC',
-        ink: '#3D5A53',
-        'muted-ink': '#4A6660',
-        gold: '#C59B27',
+        forest: '#17302E',
+        teal: '#1F4E4A',
+        ivory: '#F2EFEA',
+        stone: '#E4E4DE',
+        sage: '#CFD8D5',
+        ink: '#34504C',
+        'muted-ink': '#4A6461',
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         card: {

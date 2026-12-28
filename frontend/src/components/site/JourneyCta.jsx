@@ -47,9 +47,9 @@ export const JourneyCta = () => {
         </div>
         <div className="relative mx-auto w-full max-w-[420px] lg:col-span-5 lg:max-w-none">
           <motion.svg style={{ rotate: rot }} viewBox="0 0 200 200" className="absolute -inset-6 h-[calc(100%+3rem)] w-[calc(100%+3rem)]" aria-hidden="true">
-            <circle cx="100" cy="100" r="96" fill="none" stroke="#2F6A5F" strokeWidth="2" strokeDasharray="1 7" />
+            <circle cx="100" cy="100" r="96" fill="none" stroke="#CFD8D5" strokeOpacity="0.45" strokeWidth="2" strokeDasharray="1 7" />
           </motion.svg>
-          <div className="relative aspect-square overflow-hidden rounded-full border-[10px] border-[#264A42]">
+          <div className="relative aspect-square overflow-hidden rounded-full border-[10px] border-teal">
             <motion.img src={JOURNEY.image} alt="Moss-covered stone lantern in soft light" style={{ y, scale: 1.3 }} className="h-full w-full object-cover" loading="lazy" />
           </div>
         </div>

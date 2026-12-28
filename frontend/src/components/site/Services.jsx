@@ -7,7 +7,7 @@ import { Eyebrow, MaskTitle, Reveal } from "./motion";
 const TONES = {
   forest: { card: "bg-forest text-ivory", body: "text-ivory/85", accent: "text-sage", rule: "border-ivory/15", btn: "bg-ivory text-forest hover:bg-sage" },
   stone: { card: "bg-stone text-forest", body: "text-ink", accent: "text-teal", rule: "border-forest/15", btn: "bg-forest text-ivory hover:bg-teal" },
-  ivory: { card: "bg-[#FFFDF9] text-forest border border-forest/10", body: "text-ink", accent: "text-teal", rule: "border-forest/15", btn: "bg-forest text-ivory hover:bg-teal" },
+  ivory: { card: "bg-[#F8F6F2] text-forest border border-forest/10", body: "text-ink", accent: "text-teal", rule: "border-forest/15", btn: "bg-forest text-ivory hover:bg-teal" },
   teal: { card: "bg-teal text-ivory", body: "text-ivory/85", accent: "text-sage", rule: "border-ivory/15", btn: "bg-ivory text-forest hover:bg-sage" },
 };
 const FRAMES = { arch: "rounded-t-full rounded-b-[24px]", circle: "rounded-full aspect-square", pill: "rounded-[999px]" };
@@ -47,7 +47,7 @@ const Card = ({ s, i, onBook }) => {
     <article
       ref={ref}
       data-testid={`service-card-${s.id}`}
-      className={`relative rounded-[32px] p-6 sm:p-10 lg:sticky lg:top-[var(--stick-top)] lg:p-12 ${t.card} shadow-[0_-20px_60px_-30px_rgba(23,41,36,0.35)]`}
+      className={`relative rounded-[32px] p-6 sm:p-10 lg:sticky lg:top-[var(--stick-top)] lg:p-12 ${t.card} shadow-[0_-20px_60px_-30px_rgba(23,48,46,0.35)]`}
       style={{ "--stick-top": `${top}px` }}
     >
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">

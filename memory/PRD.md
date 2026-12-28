@@ -60,6 +60,12 @@ PROJECT: Healing Therapies website (NLP healing, Reiki healing, and emotional we
 - SEO: title, description, canonical, OG/Twitter, JSON-LD, robots, sitemap
 - Verified: desktop 1440 + mobile 390 screenshots; booking flow produced correct prefilled WhatsApp URL; production build passes
 
+## Update (2026-12-28) — colour theme matched to logo
+- Palette sampled from the re-uploaded logo: forest #17302E (background), ring teal #1F4E4A, ivory #F2EFEA, sage #CFD8D5; derived stone #E4E4DE, ink #34504C, muted #4A6461
+- Applied across Tailwind tokens, shadcn CSS vars, all section accents, intro, favicon, theme-color; gold accent removed
+- Floating WhatsApp button now brand forest with teal ring (was WhatsApp green)
+- Logo URL switched to the new upload's public link
+
 ## Backlog
 - P0: Real WhatsApp/phone/email/address/hours; Namrata portrait; certificate images
 - P1: Real blog articles (from /Blogs) with article pages; success stories (with consent); Google Maps embed

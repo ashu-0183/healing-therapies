@@ -17,7 +17,7 @@ const MobileMenu = ({ onNav, onClose }) => (
   >
     <div className="flex items-center justify-between">
       <span className="flex items-center gap-3">
-        <LogoMark ring="#2F6A5F" letter="#FAF6F0" />
+        <LogoMark ring="#1F4E4A" letter="#F2EFEA" />
         <Wordmark tone="dark" />
       </span>
       <button
@@ -81,7 +81,7 @@ export const Header = ({ visible }) => {
       <motion.header
         data-testid="main-navbar"
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500 ${
-          solid ? "bg-ivory/80 shadow-[0_1px_0_rgba(23,41,36,0.08)] backdrop-blur-xl" : "bg-transparent"
+          solid ? "bg-ivory/80 shadow-[0_1px_0_rgba(23,48,46,0.08)] backdrop-blur-xl" : "bg-transparent"
         }`}
         initial={{ y: -100 }}
         animate={{ y: visible && !hidden ? 0 : -100 }}

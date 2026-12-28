@@ -49,7 +49,7 @@ export const Footer = () => (
         </div>
       </div>
     </div>
-    <p aria-hidden="true" className="mt-20 select-none whitespace-nowrap pb-6 text-center font-serif text-[13vw] font-light leading-[0.9] tracking-[-0.04em] text-[#1F3A33]">
+    <p aria-hidden="true" className="mt-20 select-none whitespace-nowrap pb-6 text-center font-serif text-[13vw] font-light leading-[0.9] tracking-[-0.04em] text-[#1D3C39]">
       Healing Therapies
     </p>
     <div className="border-t border-ivory/10">

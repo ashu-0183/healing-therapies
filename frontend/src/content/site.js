@@ -11,7 +11,7 @@ export const CONTACT = {
 };
 
 export const LOGO_PNG =
-  "https://customer-assets-gfyr7b9c.emergentagent.net/job_5867b5ca-8c03-4222-813e-c17f0a8e5cf7/artifacts/92c7b1d35b20bcfc_Healing%20Therapies%20Logo.png";
+  "https://customer-assets-lqy194kg.emergentagent.net/job_healing-therapies--3eaido5t/artifacts/4cd4d3b385f441e4_Healing%20Therapies%20Logo.png";
 
 export const DEFAULT_WA_MESSAGE =
   "Hello Healing Therapies, I would like to book a session with Namrata.";
