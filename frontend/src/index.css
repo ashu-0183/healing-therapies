@@ -4,6 +4,15 @@
 
 html {
     -webkit-text-size-adjust: 100%;
+    color-scheme: only light;
+}
+
+:root,
+input,
+select,
+textarea,
+button {
+    color-scheme: only light;
 }
 
 body {
