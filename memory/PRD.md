@@ -1,0 +1,69 @@
+# Healing Therapies — PRD
+
+## Original problem statement
+Build the Healing Therapies website (healingtherapy.in) for GitHub Pages (mobile and desktop responsive). Attach `Healing Therapies Logo.png` with this prompt.
+
+PROJECT: Healing Therapies website (NLP healing, Reiki healing, and emotional wellness landing page — healingtherapy.in)
+
+1. BUSINESS DETAILS (real info only; keep missing items as placeholders)
+- Business name + tagline: Healing Therapies — "Transform Your Mind. Restore Your Balance. Rediscover Yourself."
+- Owner / practitioner: Namrata (Trainer, Therapist, Transformational Coach; 18 years' experience; certified Reiki Master & NLP Practitioner; former Training Manager in multinational financial institutions; Panel Psychologist with NDTV, 50+ TV programmes; trained 2,000+ financial advisors/managers; social impact initiatives reaching 1,500+ young girls; registration no.: [PLACEHOLDER]; awards: [PLACEHOLDER])
+- Address: [PLACEHOLDER — online & in-person consultations offered]
+- Phone: [PLACEHOLDER]   WhatsApp: [PLACEHOLDER]   Email: [PLACEHOLDER]
+- Opening hours: [PLACEHOLDER]
+- Logo + brand colours: Attached `Healing Therapies Logo.png` (from /Logo); primary #172924, accent #264A42, paired with warm ivory/beige #EAE7DF / #FAF6F0
+
+2. PAGES & SECTIONS (in order)
+- Home/Hero (headline, subline, trust strip, BOOK YOUR SESSION / CONNECT ON WHATSAPP)
+- Challenges: "Discover a Better Relationship With Yourself" checklist of 7
+- About: "Meet Namrata – Your Guide Towards Personal Growth", credentials, social impact, quote
+- Services: NLP Healing (BOOK AN NLP SESSION), Reiki Healing (EXPERIENCE A REIKI SESSION), Emotional Wellness & Personal Development, Relationship & Communication Healing
+- Process: "How Does It Work?" (Steps 1–4)
+- Trust & Credentials: "Why Choose Healing Therapies?", Reiki & NLP certificate slots ([PLACEHOLDER])
+- Stories & Resources: Success Stories ([PLACEHOLDER]), Blogs & Resources (from /Blogs)
+- Team / Profile: Namrata's professional image + bio
+- Contact / Booking: form (Name, Contact, Session Type, Mode, Notes) + map ([PLACEHOLDER])
+- Floating WhatsApp/Call button: "Hello Healing Therapies, I would like to book a session with Namrata."
+3. English only. 4. Enquiries open WhatsApp with details filled in. 5. Editorial warm beige/ivory with forest green & ring teal.
+6. Extras: Google search setup, online booking, blog. 7. Static site for GitHub Pages, custom domain healingtherapy.in, phone + desktop.
+(Full copy came from the attached "Website Requirements.docx".)
+
+## Choices (user skipped questions → defaults)
+- WhatsApp number: placeholder (links open WhatsApp without a fixed recipient until set)
+- Stock mood photos as stand-ins; Namrata portrait + certificates stay as labelled slots
+- Blogs: 3 "Coming soon" cards with placeholder titles
+- Extras: Google search setup + preferred date/time in booking form
+- English only
+
+## Architecture
+- Frontend-only React (CRA/craco) + Tailwind + framer-motion + Lenis + react-fast-marquee + shadcn Select + sonner. No backend used.
+- All copy/config in `frontend/src/content/site.js` (CONTACT placeholders, image paths, sections).
+- WhatsApp links built in `src/lib/whatsapp.js`; smooth scroll in `src/lib/scroll.js`.
+- Sections in `src/components/site/*`.
+- GitHub Pages: `public/CNAME` (healingtherapy.in), `.nojekyll`, `robots.txt`, `sitemap.xml`, `favicon.svg`; workflow `/.github/workflows/deploy-pages.yml` builds `frontend` and deploys `frontend/build`.
+- Images stored locally in `frontend/public/images/` (Unsplash/Pexels stand-ins). Logo PNG served from its public Emergent asset URL.
+
+## User personas
+- Adults seeking emotional balance, confidence, stress relief (online or in-person)
+- Namrata (owner) — edits content/placeholders
+
+## Implemented (2026-12-28)
+- Intro curtain (ring draws + H), masked line-by-line hero reveal, 3D tilt + parallax arched hero photo, rotating 18-years badge
+- Slow editorial marquee; interactive 7-item challenge check-in (selected items flow into WhatsApp booking message)
+- About bento (journey list, 18 / 2,000+ / 50+ / 1,500+ stats, parallax quote)
+- 4 sticky-stacking therapy cards (auto-fit to viewport height), CTAs pre-select session type in form
+- Process timeline with scroll-drawn line; Why Choose (7 points) + 2 certificate slots
+- Success Stories placeholder, 3 blog "Coming soon" cards
+- Practitioner profile with spotlight portrait slot + facts (registration/awards placeholders)
+- Begin Your Journey CTA band; booking form → WhatsApp (validation, mode, date, time, notes, toast)
+- Contact details & map placeholders; floating WhatsApp (call button appears once phone set); footer
+- SEO: title, description, canonical, OG/Twitter, JSON-LD, robots, sitemap
+- Verified: desktop 1440 + mobile 390 screenshots; booking flow produced correct prefilled WhatsApp URL; production build passes
+
+## Backlog
+- P0: Real WhatsApp/phone/email/address/hours; Namrata portrait; certificate images
+- P1: Real blog articles (from /Blogs) with article pages; success stories (with consent); Google Maps embed
+- P2: Hindi version; email alerts; online payments; OG share image in 1200x630
+
+## Next tasks
+- Swap placeholders in `src/content/site.js` once the owner shares details/files

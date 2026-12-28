@@ -1,0 +1,494 @@
+{
+  "project_name": "Healing Therapies (healingtherapy.in)",
+  "app_type": "landing_page",
+  "framework_stack": "React 19, Tailwind CSS v3, Framer Motion, Lucide React, Lenis, Sonner, React Fast Marquee",
+  "theme": {
+    "base": "Warm editorial ivory/beige surfaces balanced with deep forest green and ring teal accents",
+    "primary_mode": "light_editorial",
+    "background_hero": "#FAF6F0",
+    "background_section_alternate": "#EAE7DF",
+    "background_deep_contrast": "#172924",
+    "text_primary": "#172924",
+    "text_secondary": "#3D5A53",
+    "text_muted": "#6E8B83",
+    "text_on_dark": "#FAF6F0"
+  },
+  "color_palette": {
+    "brand_primary": {
+      "hex": "#172924",
+      "hsl": "165 28% 12%",
+      "role": "Deep Forest Green. Header accents, high-impact headings, primary CTAs, contrast cards, footer canvas."
+    },
+    "brand_accent": {
+      "hex": "#264A42",
+      "hsl": "169 32% 22%",
+      "role": "Ring Teal. Circular emblem borders, secondary badges, active pill states, therapeutic borders."
+    },
+    "surface_ivory_light": {
+      "hex": "#FAF6F0",
+      "hsl": "36 43% 96%",
+      "role": "Warm Ivory. Primary page canvas, airy backdrop, card background on dark sections."
+    },
+    "surface_beige_stone": {
+      "hex": "#EAE7DF",
+      "hsl": "43 17% 90%",
+      "role": "Warm Beige Stone. Alternating section surfaces, nested bento cells, subtle container borders."
+    },
+    "surface_sage_subtle": {
+      "hex": "#D8E2DC",
+      "hsl": "146 15% 87%",
+      "role": "Pale Sage Wash. Tag backgrounds, icon badges, delicate dividers."
+    },
+    "accent_gold_warm": {
+      "hex": "#C59B27",
+      "hsl": "44 67% 46%",
+      "role": "Warm Ochre/Gold highlight. Trust ratings, 18 years milestone stars, ceremonial quotes."
+    },
+    "whatsapp_green": {
+      "hex": "#25D366",
+      "role": "Floating action button and WhatsApp CTA secondary indicator."
+    }
+  },
+  "typography": {
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap",
+    "headline_font": "'Cormorant Garamond', Georgia, serif",
+    "body_font": "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
+    "accent_mono_font": "'JetBrains Mono', monospace",
+    "scale": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-serif font-light tracking-tight leading-[1.08] text-[#172924]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-serif font-normal tracking-tight leading-[1.15] text-[#172924]",
+      "subsection_h3": "text-xl sm:text-2xl font-serif font-medium text-[#172924]",
+      "card_title_h4": "text-lg sm:text-xl font-sans font-semibold text-[#172924]",
+      "overline_eyebrow": "text-xs font-mono uppercase tracking-[0.22em] text-[#264A42]",
+      "body_standard": "text-base font-sans font-normal text-[#3D5A53] leading-relaxed",
+      "body_small": "text-sm font-sans font-normal text-[#6E8B83] leading-normal"
+    },
+    "anti_default_rule": "NEVER use Inter or system sans for H1/H2/H3. Cormorant Garamond gives high-end editorial calm. All section overlines must be JetBrains Mono tracking-[0.22em]."
+  },
+  "logo_mark_strategy": {
+    "original_asset": "/Logo/Healing Therapies Logo.png",
+    "logo_spec": "Opaque deep forest green (#172924) canvas with delicate ring teal circle (#264A42) embracing ivory serif 'H'. Below: wide-tracked uppercase 'HEALING THERAPIES' and 'NLP · REIKI'.",
+    "navbar_implementation": "Render inline crisp SVG symbol with ring teal border + serif 'H' in #172924 on warm ivory background, paired with clean typography 'HEALING THERAPIES' (tracking-widest text-xs font-medium). For dark footer, display full badge with ivory text and pale sage sub-labels.",
+    "favicon_spec": "Teal ring with serif 'H' on #172924 background."
+  },
+  "image_urls": {
+    "hero_atmosphere": {
+      "url": "https://images.unsplash.com/photo-1796077912186-68e483038a6b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwyfHxtZWRpdGF0aW9uJTIwc2VyZW5lJTIwbmF0dXJlfGVufDB8fHx8MTc5ODQ2NzYwNnww&ixlib=rb-4.1.0&q=85",
+      "category": "hero_visual",
+      "description": "Stone lantern with vibrant soft green moss in gentle diffused morning light — tranquility and centered presence"
+    },
+    "reiki_healing_hands": {
+      "url": "https://images.pexels.com/photos/5240734/pexels-photo-5240734.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "services_reiki",
+      "description": "Serene woman with closed eyes receiving calming reiki touch therapy in warm cozy atmosphere"
+    },
+    "meditation_lake_tranquility": {
+      "url": "https://images.pexels.com/photos/20367722/pexels-photo-20367722.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "services_emotional_wellness",
+      "description": "Person seated in mindful meditation beside tranquil still blue water, symbolizing restored internal balance"
+    },
+    "therapist_namrata_portrait": {
+      "url": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwxfHxjYWxtJTIwdGhlcmFwaXN0JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzk4NDY3NjA2fDA&ixlib=rb-4.1.0&q=85",
+      "category": "about_namrata_profile",
+      "description": "Namrata professional portrait placeholder: gentle, empathetic smile in clean natural daylight, warm posture"
+    },
+    "hands_energy_offering": {
+      "url": "https://images.unsplash.com/photo-1599659593072-10de2e109486?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxyZWlraSUyMGVuZXJneSUyMGhlYWxpbmclMjBoYW5kc3xlbnwwfHx8fDE3OTg0Njc2MDZ8MA&ixlib=rb-4.1.0&q=85",
+      "category": "services_nlp_energy",
+      "description": "Two open cupped hands held upward in receptive harmony and energetic release"
+    },
+    "reiki_treatment_session": {
+      "url": "https://images.pexels.com/photos/6998270/pexels-photo-6998270.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "process_atmosphere",
+      "description": "Holistic therapy session indoors with therapist placing hands gently for energy alignment"
+    }
+  },
+  "sections_layout_and_architecture": [
+    {
+      "section_id": "navbar",
+      "component_name": "HeaderNav",
+      "background": "bg-[#FAF6F0]/85 backdrop-blur-md border-b border-[#172924]/10 sticky top-0 z-50",
+      "desktop_layout": "Flex justify-between items-center px-6 lg:px-12 py-4 h-20 max-w-7xl mx-auto",
+      "mobile_layout": "Flex justify-between items-center px-4 py-3.5 h-16 with slide-out sheet drawer",
+      "elements": [
+        "Brand emblem: Ring teal circle with serif 'H' + text 'HEALING THERAPIES' with subtitle 'NLP · REIKI'",
+        "Desktop Links: 'Challenges', 'About Namrata', 'Therapies', 'How It Works', 'Credentials', 'Resources'",
+        "CTA Button: 'Book a Session' in solid #172924 with ivory text and hover:bg-[#264A42]",
+        "Secondary WhatsApp quick icon with live pulse dot"
+      ],
+      "testing_id": "main-navbar"
+    },
+    {
+      "section_id": "hero",
+      "component_name": "HeroKinetic",
+      "background": "bg-[#FAF6F0] relative overflow-hidden pt-12 pb-20 lg:pt-16 lg:pb-28",
+      "art_direction": "Editorial warm ivory canvas with delicate hand-drawn concentric soothing rings. Kinetic masked line-by-line heading reveal. Split asymmetric grid: Left 7 cols editorial statement + trust strip + CTAs; Right 5 cols arched window framing serene meditation visual with floating gold credential chip.",
+      "content": {
+        "eyebrow": "NLP HEALING · REIKI HEALING · EMOTIONAL WELLNESS",
+        "headline_line_1": "Transform Your Mind.",
+        "headline_line_2": "Restore Your Balance.",
+        "headline_line_3": "Rediscover Yourself.",
+        "subline": "Personalised therapeutic journeys combining the transformative science of Neuro-Linguistic Programming with the deep vibrational harmony of Usui Reiki.",
+        "trust_strip_items": [
+          "18 Years of Experience",
+          "Personalised 1-on-1 Sessions",
+          "Online & In-Person Consultations"
+        ],
+        "primary_cta": {
+          "label": "BOOK YOUR SESSION",
+          "action": "Smooth scroll to #booking-form",
+          "data_testid": "hero-book-session-button"
+        },
+        "secondary_cta": {
+          "label": "CONNECT ON WHATSAPP",
+          "action": "Opens WhatsApp with prefilled inquiry message",
+          "data_testid": "hero-whatsapp-button"
+        }
+      },
+      "testing_id": "hero-section"
+    },
+    {
+      "section_id": "editorial_marquee",
+      "component_name": "EditorialRibbonMarquee",
+      "background": "bg-[#EAE7DF] border-y border-[#172924]/10 py-4",
+      "visual": "Slow smooth drift (28s speed) with serif and mono alternating phrases separated by delicate circular teal glyphs (✦, ☼, ⟡)",
+      "items": [
+        "Emotional Clarity",
+        "Subconscious Re-patterning",
+        "Reiki Usui Healing",
+        "Anxiety & Stress Dissolution",
+        "Inner Child Integration",
+        "Mindful Relationship Alignment",
+        "NDTV Panel Psychologist",
+        "2,000+ Professionals Guided"
+      ],
+      "testing_id": "editorial-marquee"
+    },
+    {
+      "section_id": "challenges",
+      "component_name": "ChallengesChecklist",
+      "background": "bg-[#FAF6F0] py-20 lg:py-28 px-6 max-w-7xl mx-auto",
+      "concept": "Discover a Better Relationship With Yourself. A structured 7-item emotional and mental diagnostic checklist. Each item has an interactive gentle toggle showing recognition and compassionate guidance.",
+      "items_7": [
+        {"num": "01", "title": "Overthinking & Chronic Mental Fatigue", "desc": "Caught in repetitive loop thoughts, decision paralysis, or relentless internal critique."},
+        {"num": "02", "title": "Anxiety, Unsettled Energy & Restlessness", "desc": "Physical tight chest, shallow breathing, and persistent anticipation of worst-case scenarios."},
+        {"num": "03", "title": "Unprocessed Emotional Weight & Grief", "desc": "Carrying past burdens, sudden overwhelm, or lingering sadness that dulls present joy."},
+        {"num": "04", "title": "Self-Doubt & Diminished Confidence", "desc": "Imposter feelings, hesitation to step into your voice, and struggle asserting healthy boundaries."},
+        {"num": "05", "title": "Relationship Friction & Communication Blocks", "desc": "Repeated relational patterns, feeling misunderstood, or fearing authentic vulnerability."},
+        {"num": "06", "title": "Career Stagnation & Loss of Direction", "desc": "Disconnection from purpose, burnout in high-demand roles, and yearning for clarity."},
+        {"num": "07", "title": "Disconnection From Your Inner Peace", "desc": "Living on automated survival mode rather than grounded, joyful, conscious intention."}
+      ],
+      "closing_note": "You do not have to carry this alone. Healing begins the moment awareness is met with gentle, structured guidance.",
+      "testing_id": "challenges-section"
+    },
+    {
+      "section_id": "about_namrata",
+      "component_name": "MeetNamrataSection",
+      "background": "bg-[#EAE7DF] py-20 lg:py-28 px-6",
+      "grid_layout": "Bento-style 12-column grid. Col 1-5 contains Namrata's portrait slot with arched frame, experience seal, and local image mapping indicator (/Namrata professional Images for Landing Page). Col 6-12 houses editorial narrative, stats strip, and the signature quote.",
+      "stats": [
+        {"value": "18+", "label": "Years Experience", "sub": "Clinical & Corporate Guidance"},
+        {"value": "2,000+", "label": "Professionals Trained", "sub": "MNC Financial Managers & Advisors"},
+        {"value": "50+", "label": "National TV Broadcasts", "sub": "Panel Psychologist with NDTV"},
+        {"value": "1,500+", "label": "Young Girls Empowered", "sub": "Grassroots Social Impact Initiatives"}
+      ],
+      "quote": {
+        "text": "“Do what you can, with what you have, where you are.”",
+        "author": "Namrata — Trainer, Therapist & Transformational Coach"
+      },
+      "credentials_pills": [
+        "Certified Reiki Master",
+        "Licensed NLP Practitioner",
+        "Former MNC Financial Training Head",
+        "Panel Psychologist (NDTV)"
+      ],
+      "testing_id": "about-namrata-section"
+    },
+    {
+      "section_id": "services",
+      "component_name": "SignatureTherapies",
+      "background": "bg-[#FAF6F0] py-20 lg:py-28 px-6 max-w-7xl mx-auto",
+      "header": {
+        "eyebrow": "MODALITIES & PATHWAYS",
+        "title": "Four Signature Therapeutic Pathways",
+        "subtitle": "Blended science and subtle energy work tailored to your unique emotional blueprint."
+      },
+      "cards_4": [
+        {
+          "id": "nlp-healing",
+          "number": "01",
+          "title": "NLP Healing (Neuro-Linguistic Programming)",
+          "tagline": "Rewire Limiting Neural Patterns & Unlock Inner Resilience",
+          "summary": "Fast, transformative methodology addressing how language, memory, and subconscious coding govern your emotional responses. Dissolve phobias, eliminate negative self-talk, and install empowering beliefs.",
+          "focus_areas": ["Subconscious beliefs", "Trauma desensitisation", "Decision alignment", "Behavioral triggers"],
+          "cta_label": "BOOK AN NLP SESSION",
+          "prefill_session": "NLP Healing",
+          "highlight": true
+        },
+        {
+          "id": "reiki-healing",
+          "number": "02",
+          "title": "Reiki Energy Healing",
+          "tagline": "Usui Vibrational Restructuring for Deep Somatic Release",
+          "summary": "Gentle, non-invasive channeled life-force energy that cleanses subtle energy meridians (chakras), dissolves accumulated somatic tension, and initiates profound autonomic nervous system reset.",
+          "focus_areas": ["Chakra harmonization", "Insomnia & stress release", "Physical vitality", "Emotional clearing"],
+          "cta_label": "EXPERIENCE A REIKI SESSION",
+          "prefill_session": "Reiki Healing",
+          "highlight": true
+        },
+        {
+          "id": "emotional-wellness",
+          "number": "03",
+          "title": "Emotional Wellness & Personal Development",
+          "tagline": "Structured Coaching for Lifelong Inner Steadiness",
+          "summary": "Holistic coaching frameworks designed to cultivate emotional agility, navigate grief or major life transitions, and build an unshakable core of self-worth.",
+          "focus_areas": ["Emotional resilience", "Life transition navigation", "Workplace burnout", "Daily mindfulness routines"],
+          "cta_label": "EXPLORE EMOTIONAL WELLNESS",
+          "prefill_session": "Emotional Wellness & Personal Development",
+          "highlight": false
+        },
+        {
+          "id": "relationship-healing",
+          "number": "04",
+          "title": "Relationship & Communication Healing",
+          "tagline": "Rebuilding Compassionate Connection & Clear Boundaries",
+          "summary": "Decode interpersonal triggers, heal attachment wounds, and master the art of empathic assertive dialogue within partnerships, families, and high-stakes teams.",
+          "focus_areas": ["Attachment repair", "Non-violent communication", "Boundary sovereignty", "Mutual trust restoration"],
+          "cta_label": "BEGIN RELATIONSHIP HEALING",
+          "prefill_session": "Relationship & Communication Healing",
+          "highlight": false
+        }
+      ],
+      "testing_id": "services-section"
+    },
+    {
+      "section_id": "process",
+      "component_name": "HowDoesItWork",
+      "background": "bg-[#172924] text-[#FAF6F0] py-20 lg:py-28 px-6",
+      "header": {
+        "eyebrow": "A RESPECTFUL, SAFE CONTAINER",
+        "title": "How Does It Work?",
+        "subtitle": "Every consultation is confidential, gentle, and paced according to your comfort."
+      },
+      "steps_4": [
+        {
+          "step": "Step 01",
+          "title": "Intake & Exploratory Dialogue",
+          "desc": "Share your current emotional landscape, recurring bottlenecks, and what equilibrium looks like for you in a strictly judgment-free setting."
+        },
+        {
+          "step": "Step 02",
+          "title": "Personalised Modality Design",
+          "desc": "Namrata curates whether your session calls for structured NLP cognitive reframing, calming Usui Reiki energetic realignment, or an integrated blend."
+        },
+        {
+          "step": "Step 03",
+          "title": "The Experiential Session",
+          "desc": "Engage in guided subconscious clearing or restful energy transmission (online via secure video or in-person in a tranquil sanctuary)."
+        },
+        {
+          "step": "Step 04",
+          "title": "Integration & Sustained Grounding",
+          "desc": "Receive actionable somatic anchors, daily breath-energy rituals, and check-in support to anchor lasting neurological and emotional changes."
+        }
+      ],
+      "testing_id": "process-section"
+    },
+    {
+      "section_id": "trust_credentials",
+      "component_name": "WhyChooseCredentials",
+      "background": "bg-[#FAF6F0] py-20 lg:py-28 px-6 max-w-7xl mx-auto",
+      "points_7": [
+        "18 years of cross-disciplinary mastery blending corporate leadership psychology with ancient energy medicine.",
+        "Certified Usui Reiki Master and Licensed Neuro-Linguistic Programming Practitioner.",
+        "NDTV Panel Psychologist with 50+ national appearances simplifying complex human behavior.",
+        "Corporate acumen: Guided 2,000+ multinational financial leaders through high-stress crisis resolution.",
+        "Dedicated social mission: Grounded mental health education delivered to 1,500+ underprivileged girls.",
+        "Dual consultation modes: High-definition private online sessions worldwide and serene in-person consultations.",
+        "Absolute confidentiality, clinical integrity, and personalized pacing without one-size-fits-all formulas."
+      ],
+      "certificate_slots": [
+        {
+          "title": "Usui Reiki Master Certification",
+          "issuer": "Traditional Reiki Lineage",
+          "badge": "PLACEHOLDER — Ready for image upload (/Certificates/Reiki_Certificate.jpg)",
+          "status": "Verified Master Level"
+        },
+        {
+          "title": "Licensed NLP Practitioner",
+          "issuer": "International NLP Federation Standards",
+          "badge": "PLACEHOLDER — Ready for image upload (/Certificates/NLP_Certificate.jpg)",
+          "status": "Accredited Practitioner"
+        }
+      ],
+      "testing_id": "credentials-section"
+    },
+    {
+      "section_id": "stories_and_resources",
+      "component_name": "StoriesAndResources",
+      "background": "bg-[#EAE7DF] py-20 lg:py-28 px-6",
+      "success_stories": {
+        "title": "Client Journeys & Reflections",
+        "status_notice": "Client feedback and transformation stories are published strictly with prior informed consent to protect personal vulnerability.",
+        "placeholder_cards": [
+          {
+            "category": "NLP Trajectory",
+            "headline": "Dissolving Ten Years of Public Speaking Anxiety",
+            "meta": "MNC Vice President · Online Sessions",
+            "consent_status": "Client narrative archived with consent — Full case study releasing shortly"
+          },
+          {
+            "category": "Reiki Restorative",
+            "headline": "Somatic Sleep Recovery & Nervous System Reset",
+            "meta": "Entrepreneur & Mother · In-Person Therapy",
+            "consent_status": "Client narrative archived with consent — Full case study releasing shortly"
+          },
+          {
+            "category": "Emotional Transformation",
+            "headline": "Finding Grounded Identity Through Major Life Transition",
+            "meta": "Creative Director · Integrated NLP & Reiki",
+            "consent_status": "Client narrative archived with consent — Full case study releasing shortly"
+          }
+        ]
+      },
+      "blogs_and_resources": {
+        "title": "Insights & Therapeutic Musings",
+        "local_source_notice": "Mapped to local /Blogs directory — Content updates sync dynamically.",
+        "blog_cards": [
+          {
+            "tag": "NLP Insight",
+            "title": "The Architecture of Inner Dialogue: How Words Shape Blood Chemistry",
+            "read_time": "5 min read",
+            "status": "Coming soon"
+          },
+          {
+            "tag": "Reiki & Energy",
+            "title": "Understanding the Subtle Body: Why Stress Settles in the Solar Plexus",
+            "read_time": "7 min read",
+            "status": "Coming soon"
+          },
+          {
+            "tag": "Daily Balance",
+            "title": "Five Morning Micro-Rituals for Instant Somatic Grounding",
+            "read_time": "4 min read",
+            "status": "Coming soon"
+          }
+        ]
+      },
+      "testing_id": "stories-and-resources-section"
+    },
+    {
+      "section_id": "booking_and_contact",
+      "component_name": "BookingContactSection",
+      "background": "bg-[#FAF6F0] py-20 lg:py-28 px-6 max-w-7xl mx-auto",
+      "layout": "Two column grid: Left side contains warm practitioner welcome, location/hours placeholders, direct contact triggers; Right side contains interactive Booking Form with WhatsApp payload generator.",
+      "form_fields": [
+        {"name": "fullName", "label": "Full Name", "type": "text", "required": true, "placeholder": "Your name"},
+        {"name": "contactNumber", "label": "Phone / WhatsApp Number", "type": "tel", "required": true, "placeholder": "+91 98765 43210"},
+        {"name": "email", "label": "Email Address (Optional)", "type": "email", "required": false, "placeholder": "your@email.com"},
+        {
+          "name": "sessionType",
+          "label": "Therapeutic Modality",
+          "type": "select",
+          "options": [
+            "NLP Healing",
+            "Reiki Healing",
+            "Emotional Wellness & Personal Development",
+            "Relationship & Communication Healing",
+            "General Consultation / Undecided"
+          ],
+          "required": true
+        },
+        {
+          "name": "mode",
+          "label": "Session Mode",
+          "type": "radio",
+          "options": ["Online Video Consultation", "In-Person Sanctuary Consultation"],
+          "default": "Online Video Consultation"
+        },
+        {"name": "preferredDate", "label": "Preferred Date", "type": "date", "required": true},
+        {
+          "name": "preferredTime",
+          "label": "Preferred Time of Day",
+          "type": "select",
+          "options": ["Morning (10:00 AM – 1:00 PM)", "Afternoon (2:00 PM – 5:00 PM)", "Evening (5:30 PM – 8:00 PM)"]
+        },
+        {"name": "notes", "label": "Notes / What brings you here today?", "type": "textarea", "placeholder": "Share any specific emotions, challenges, or goals you wish to focus on..."}
+      ],
+      "submission_behavior": "Validates inputs via React state, displays an elegant Sonner notification, and automatically generates a structured WhatsApp click-to-chat URL (wa.me) opening WhatsApp with all user details and session preferences pre-filled.",
+      "placeholders_block": {
+        "address": "[PLACEHOLDER — In-person sanctuary address in Delhi NCR & Global online consultations]",
+        "phone": "[PLACEHOLDER — Direct Appointment Desk: +91 98XXX XXXXX]",
+        "whatsapp": "[PLACEHOLDER — WhatsApp Dedicated Line]",
+        "email": "[PLACEHOLDER — namrata@healingtherapy.in]",
+        "opening_hours": "[PLACEHOLDER — Monday to Saturday, 10:00 AM – 7:30 PM IST]",
+        "map_placeholder": "Interactive embedded map visual with placeholder badge for physical studio pin."
+      },
+      "testing_id": "booking-contact-section"
+    },
+    {
+      "section_id": "floating_whatsapp",
+      "component_name": "FloatingWhatsAppButton",
+      "spec": "Fixed bottom-6 right-6 z-40 flex items-center gap-3 bg-[#25D366] text-white px-4 py-3 rounded-full shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-200 cursor-pointer",
+      "tooltip": "Connect with Namrata on WhatsApp",
+      "prefilled_message": "Hello Healing Therapies, I would like to book a session with Namrata.",
+      "testing_id": "floating-whatsapp-btn"
+    },
+    {
+      "section_id": "footer",
+      "component_name": "FooterSection",
+      "background": "bg-[#172924] text-[#FAF6F0] pt-20 pb-12 px-6 border-t border-[#264A42]/40",
+      "structure": [
+        "Column 1: Logo Mark + 'HEALING THERAPIES' + Tagline 'Transform Your Mind. Restore Your Balance. Rediscover Yourself.' + Practitioner Registration No: [PLACEHOLDER]",
+        "Column 2: Quick Links to all landing sections with smooth scroll triggers",
+        "Column 3: Modalities: NLP Healing, Reiki Healing, Emotional Wellness, Relationship Healing",
+        "Column 4: Contact Placeholders: Phone, Email, Hours, Consultation Sanctuaries",
+        "Bottom Bar: Copyright 2026 Healing Therapies (healingtherapy.in) · All rights reserved · Designed for GitHub Pages Custom Domain"
+      ],
+      "testing_id": "main-footer"
+    }
+  ],
+  "motion_and_interaction_rules": {
+    "lenis_smooth_scrolling": {
+      "enabled": true,
+      "lerp": 0.08,
+      "smooth_wheel": true
+    },
+    "hero_masked_reveal": {
+      "strategy": "Framer Motion line stagger. Parent container staggerChildren 0.15s, child variants y from 100% to 0% with overflow-hidden wrapper, duration 0.9s, ease [0.16, 1, 0.3, 1]."
+    },
+    "scroll_trigger_reveals": {
+      "threshold": 0.2,
+      "variants": {
+        "hidden": {"opacity": 0, "y": 28},
+        "visible": {"opacity": 1, "y": 0, "transition": {"duration": 0.65, "ease": [0.22, 1, 0.36, 1]}}
+      }
+    },
+    "hover_states": {
+      "buttons": "Subtle scale up (1.02), shadow expansion, and border color shift. No abrupt transition: all.",
+      "cards": "Border shifts from 10% dark green to #264A42 with slight -2px elevation."
+    }
+  },
+  "github_pages_deployment_spec": {
+    "custom_domain": "healingtherapy.in",
+    "cname_file": "Must contain 'healingtherapy.in' in public/CNAME for custom domain preservation on GitHub Pages build.",
+    "spa_routing": "Single page architecture, all links anchor-based with React smooth scroll to preserve static hosting compatibility."
+  },
+  "instructions_to_main_agent": [
+    "1. Follow this design_guidelines.json strictly. All files to create/edit must be in .js/.jsx syntax (NOT .tsx).",
+    "2. Implement Google Fonts import in index.html or index.css for Cormorant Garamond, Plus Jakarta Sans, and JetBrains Mono.",
+    "3. Recreate the Healing Therapies mark as crisp inline SVG in the HeaderNav and Footer so it renders flawlessly on both ivory and dark forest green surfaces without opaque white boxes.",
+    "4. Connect all 'Book' CTA buttons to scroll seamlessly to #booking-form and pre-select the appropriate session type in the dropdown.",
+    "5. Connect all WhatsApp CTAs and the Floating WhatsApp button to wa.me with encodeURIComponent('Hello Healing Therapies, I would like to book a session with Namrata.'). The booking form submission must also generate a comprehensive WhatsApp message containing the user's name, phone, chosen modality, date, mode, and notes.",
+    "6. Use Lenis smooth scroll provider wrapping the App component for that signature Awwwards/Godly momentum feel.",
+    "7. Include all 7 challenges and all 7 why-choose points from the business brief without shortening.",
+    "8. Maintain clear placeholder indicators for certificates, local /Blogs, and /Namrata professional Images as requested by the brief.",
+    "9. Add data-testid attributes to all interactive elements (buttons, inputs, tabs, selects, modal triggers) as outlined in this spec."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use dark colors as gradients. Keep dark forest green #172924 matte, deep, and grounded.",
+    "Never center-align the whole app container; use deliberate asymmetrical editorial alignments with generous breathing room (p-12, p-16, p-24).",
+    "No AI assistant emojis (🤖, 🧠, 💡, 🔮) — use Lucide React icons (Sparkles, ShieldCheck, HeartHandshake, Compass, Clock, Award, Phone, MessageSquare, etc.) with delicate 1.5px stroke weight.",
+    "Always pair Cormorant Garamond with Plus Jakarta Sans body copy for true holistic luxury editorial character."
+  ]
+}
