@@ -66,6 +66,10 @@ PROJECT: Healing Therapies website (NLP healing, Reiki healing, and emotional we
 - Floating WhatsApp button now brand forest with teal ring (was WhatsApp green)
 - Logo URL switched to the new upload's public link
 
+## Update (2026-12-28) — dark-mode lock
+- Added `<meta name="color-scheme" content="only light">` + `color-scheme: only light` on html/:root/form controls so Chrome/Edge/Opera auto-dark no longer repaints the site (verified with forced-dark Chromium at 390 and 1440)
+- Known limit: Samsung Internet's own "dark mode for websites" can still repaint pages; only the visitor can turn it off
+
 ## Backlog
 - P0: Real WhatsApp/phone/email/address/hours; Namrata portrait; certificate images
 - P1: Real blog articles (from /Blogs) with article pages; success stories (with consent); Google Maps embed
