@@ -1,9 +1,7 @@
 import { useRef } from "react";
 import { motion, useMotionTemplate, useMotionValue } from "framer-motion";
-import { ImagePlus } from "lucide-react";
 import { PROFILE } from "@/content/site";
 import { Eyebrow, Reveal, EASE } from "./motion";
-import { LogoMark } from "./Brand";
 
 const Portrait = () => {
   const ref = useRef(null);
@@ -19,27 +17,20 @@ const Portrait = () => {
     <motion.div
       ref={ref}
       onMouseMove={onMove}
-      data-testid="profile-portrait-slot"
+      data-testid="profile-portrait"
       initial={{ clipPath: "inset(12% 12% 12% 12% round 999px 999px 32px 32px)", opacity: 0.4 }}
       whileInView={{ clipPath: "inset(0% 0% 0% 0% round 999px 999px 32px 32px)", opacity: 1 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 1.4, ease: EASE }}
       className="relative aspect-[4/5] w-full overflow-hidden rounded-t-full rounded-b-[32px] bg-[#DCE1DD]"
     >
-      {PROFILE.portrait ? (
-        <img src={PROFILE.portrait} alt="Namrata, Trainer, Therapist and Transformational Coach" className="h-full w-full object-cover" />
-      ) : (
-        <div className="flex h-full flex-col items-center justify-center px-8 text-center">
-          <div className="relative flex h-40 w-40 items-center justify-center rounded-full border border-dashed border-teal/50">
-            <LogoMark className="h-24 w-24" />
-          </div>
-          <p className="mt-8 font-mono text-[10px] uppercase tracking-[0.22em] text-teal">Portrait slot</p>
-          <p className="mt-3 font-serif text-2xl text-forest">Namrata's professional photo</p>
-          <p className="mt-3 flex items-center gap-2 font-sans text-xs text-muted-ink">
-            <ImagePlus className="h-3.5 w-3.5" strokeWidth={1.5} /> [PLACEHOLDER — add from "Namrata professional Images for Landing Page"]
-          </p>
-        </div>
-      )}
+      <img
+        src={PROFILE.portrait}
+        alt="Namrata, Trainer, Therapist and Transformational Coach"
+        style={{ objectPosition: PROFILE.portraitPos }}
+        loading="lazy"
+        className="h-full w-full object-cover"
+      />
       <motion.div className="pointer-events-none absolute inset-0" style={{ background: light }} />
     </motion.div>
   );
@@ -52,7 +43,7 @@ export const Profile = () => (
         <Portrait />
       </div>
       <div className="lg:col-span-7">
-        <Eyebrow index="07" label="The practitioner" />
+        <Eyebrow index="08" label="The practitioner" />
         <Reveal>
           <h2 className="mt-6 font-serif text-[4.5rem] font-light leading-[0.9] tracking-[-0.03em] text-forest sm:text-8xl lg:text-[9rem]">
             {PROFILE.name}
@@ -70,8 +61,8 @@ export const Profile = () => (
         <dl className="mt-12 border-t border-forest/15">
           {PROFILE.facts.map((f, i) => (
             <Reveal key={f.k} delay={i * 0.04} className="grid grid-cols-1 gap-1 border-b border-forest/15 py-4 sm:grid-cols-[180px_1fr] sm:gap-6" data-testid={`profile-fact-${i + 1}`}>
-              <dt className="font-mono text-[11px] uppercase tracking-[0.2em] text-teal">{f.k}</dt>
-              <dd className={`font-sans text-[15px] ${f.placeholder ? "text-muted-ink" : "text-forest"}`}>{f.v || "[PLACEHOLDER]"}</dd>
+              <dt className="font-mono text-xs uppercase tracking-[0.2em] text-teal">{f.k}</dt>
+              <dd className={`font-sans text-[15px] ${f.placeholder ? "text-muted-ink" : "text-forest"}`}>{f.v || f.hint || "[PLACEHOLDER]"}</dd>
             </Reveal>
           ))}
         </dl>

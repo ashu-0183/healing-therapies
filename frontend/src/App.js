@@ -1,25 +1,18 @@
 import { useCallback, useEffect, useState } from "react";
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import Lenis from "lenis";
 import "lenis/dist/lenis.css";
 import { AnimatePresence, MotionConfig } from "framer-motion";
 import "@/App.css";
 import { Toaster } from "@/components/ui/sonner";
-import { setLenis, scrollToId } from "@/lib/scroll";
+import { setLenis, scrollToTop } from "@/lib/scroll";
 import { Intro } from "@/components/site/Intro";
 import { Header } from "@/components/site/Header";
-import { Hero } from "@/components/site/Hero";
-import { EditorialMarquee } from "@/components/site/EditorialMarquee";
-import { Challenges } from "@/components/site/Challenges";
-import { About } from "@/components/site/About";
-import { Services } from "@/components/site/Services";
-import { Process } from "@/components/site/Process";
-import { WhyChoose } from "@/components/site/WhyChoose";
-import { Stories } from "@/components/site/Stories";
-import { Profile } from "@/components/site/Profile";
-import { JourneyCta } from "@/components/site/JourneyCta";
-import { Booking } from "@/components/site/Booking";
 import { FloatingContact } from "@/components/site/FloatingContact";
 import { Footer } from "@/components/site/Footer";
+import Home from "@/pages/Home";
+import BlogPost from "@/pages/BlogPost";
+import Legal from "@/pages/Legal";
 
 const useLenis = () => {
   useEffect(() => {
@@ -40,45 +33,39 @@ const useLenis = () => {
   }, []);
 };
 
+const RouteScroll = () => {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    scrollToTop(true);
+  }, [pathname]);
+  return null;
+};
+
 function App() {
   useLenis();
   const reduced = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const [intro, setIntro] = useState(!reduced);
-  const [sessionType, setSessionType] = useState("");
-  const [challenges, setChallenges] = useState([]);
-
+  const [intro, setIntro] = useState(!reduced && window.location.pathname === "/");
   const endIntro = useCallback(() => setIntro(false), []);
-  const toggleChallenge = useCallback(
-    (c) => setChallenges((p) => (p.includes(c) ? p.filter((x) => x !== c) : [...p, c])),
-    []
-  );
-  const bookSession = useCallback((type) => {
-    setSessionType(type);
-    scrollToId("booking");
-  }, []);
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="App grain bg-ivory text-forest">
-        <AnimatePresence>{intro && <Intro onDone={endIntro} />}</AnimatePresence>
-        <Header visible={!intro} />
-        <main>
-          <Hero ready={!intro} />
-          <EditorialMarquee />
-          <Challenges selected={challenges} onToggle={toggleChallenge} />
-          <About />
-          <Services onBook={bookSession} />
-          <Process />
-          <WhyChoose />
-          <Stories />
-          <Profile />
-          <JourneyCta />
-          <Booking sessionType={sessionType} setSessionType={setSessionType} challenges={challenges} onToggleChallenge={toggleChallenge} />
-        </main>
-        <Footer />
-        <FloatingContact visible={!intro} />
-        <Toaster position="bottom-left" />
-      </div>
+      <BrowserRouter>
+        <RouteScroll />
+        <div className="App grain bg-ivory text-forest">
+          <AnimatePresence>{intro && <Intro onDone={endIntro} />}</AnimatePresence>
+          <Header visible={!intro} />
+          <Routes>
+            <Route path="/" element={<Home ready={!intro} />} />
+            <Route path="/blog/:slug" element={<BlogPost />} />
+            <Route path="/privacy-policy" element={<Legal doc="privacy" />} />
+            <Route path="/terms-and-conditions" element={<Legal doc="terms" />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+          <Footer />
+          <FloatingContact visible={!intro} />
+          <Toaster position="bottom-left" />
+        </div>
+      </BrowserRouter>
     </MotionConfig>
   );
 }

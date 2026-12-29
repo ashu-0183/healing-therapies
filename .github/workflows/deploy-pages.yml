@@ -30,6 +30,7 @@ jobs:
         env:
           CI: false
           GENERATE_SOURCEMAP: false
+      - run: node scripts/static-routes.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: frontend/build

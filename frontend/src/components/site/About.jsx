@@ -2,10 +2,11 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ABOUT } from "@/content/site";
 import { Eyebrow, MaskTitle, Reveal } from "./motion";
+import { AboutSlider } from "./AboutSlider";
 
 const Stat = ({ value, label, sub, className = "", testid }) => (
   <Reveal data-testid={testid} className={`flex h-full flex-col justify-between rounded-[28px] p-7 sm:p-8 ${className}`}>
-    <span className="font-mono text-[11px] uppercase tracking-[0.22em] opacity-80">{label}</span>
+    <span className="font-mono text-xs uppercase tracking-[0.22em] opacity-80">{label}</span>
     <div className="mt-10">
       <p className="font-serif text-6xl font-light leading-none sm:text-7xl">{value}</p>
       <p className="mt-3 max-w-xs font-sans text-sm leading-relaxed opacity-90">{sub}</p>
@@ -44,14 +45,16 @@ export const About = () => (
         </Reveal>
       </div>
 
-      <div className="mt-14 grid grid-cols-1 gap-4 lg:mt-20 lg:grid-cols-12">
+      <AboutSlider />
+
+      <div className="mt-4 grid grid-cols-1 gap-4 lg:grid-cols-12">
         <Reveal data-testid="about-journey-card" className="rounded-[28px] bg-ivory p-7 sm:p-10 lg:col-span-7 lg:row-span-2">
           <p className="font-serif text-2xl leading-snug text-forest sm:text-[1.7rem]">{ABOUT.paras[1]}</p>
-          <p className="mt-10 font-mono text-[11px] uppercase tracking-[0.22em] text-teal">{ABOUT.journeyLabel}</p>
+          <p className="mt-10 font-mono text-xs uppercase tracking-[0.22em] text-teal">{ABOUT.journeyLabel}</p>
           <ul className="mt-5 divide-y divide-forest/10 border-y border-forest/10">
             {ABOUT.journey.map((j, i) => (
               <li key={j} className="flex gap-5 py-4 font-sans text-[15px] leading-relaxed text-ink">
-                <span className="mt-1 font-mono text-[11px] text-teal">0{i + 1}</span>
+                <span className="mt-1 font-mono text-xs text-teal">0{i + 1}</span>
                 <span>{j}</span>
               </li>
             ))}
