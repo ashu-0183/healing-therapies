@@ -6,4 +6,29 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://healingtherapy.in/blog/how-nlp-coaching-can-help-you-understand-your-thought-patterns/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healingtherapy.in/blog/what-is-reiki-healing-and-how-does-a-session-work/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healingtherapy.in/blog/the-importance-of-healthy-boundaries-in-relationships/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://healingtherapy.in/privacy-policy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://healingtherapy.in/terms-and-conditions/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>

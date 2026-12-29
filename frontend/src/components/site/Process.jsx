@@ -21,7 +21,7 @@ export const Process = () => {
           </div>
           <Reveal className="lg:col-span-5" delay={0.15}>
             <p className="font-sans text-[15px] leading-relaxed text-ivory/80">
-              Four simple steps — from a first conversation to your continued growth. Sessions are available online and in person.
+              Four simple steps — from a first conversation to your continued growth. Sessions are available in person and online.
             </p>
           </Reveal>
         </div>
@@ -37,7 +37,7 @@ export const Process = () => {
                 <span className="absolute left-0 top-0 flex h-12 w-12 items-center justify-center rounded-full border-[3px] border-teal bg-forest font-serif text-xl lg:relative">
                   {i + 1}
                 </span>
-                <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-sage lg:mt-8">Step {i + 1}</p>
+                <p className="font-mono text-xs uppercase tracking-[0.22em] text-sage lg:mt-8">Step {i + 1}</p>
                 <h3 className="mt-3 font-serif text-3xl leading-tight">{s.title}</h3>
                 <p className="mt-4 max-w-xs font-sans text-[15px] leading-relaxed text-ivory/80">{s.text}</p>
               </Reveal>

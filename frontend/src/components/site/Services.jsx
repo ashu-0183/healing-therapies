@@ -55,7 +55,7 @@ const Card = ({ s, i, onBook }) => {
           <Media s={s} />
         </div>
         <div className="lg:col-span-7">
-          <div className={`flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.22em] ${t.accent}`}>
+          <div className={`flex items-center justify-between font-mono text-xs uppercase tracking-[0.22em] ${t.accent}`}>
             <span>Therapy {s.no}</span>
             <span>/ 04</span>
           </div>
@@ -66,7 +66,7 @@ const Card = ({ s, i, onBook }) => {
               <p key={p}>{p}</p>
             ))}
           </div>
-          <p className={`mt-7 font-mono text-[11px] uppercase tracking-[0.2em] ${t.accent}`}>{s.focusLabel}</p>
+          <p className={`mt-7 font-mono text-xs uppercase tracking-[0.2em] ${t.accent}`}>{s.focusLabel}</p>
           <ul className={`mt-3 grid grid-cols-1 border-t sm:grid-cols-2 sm:gap-x-8 ${t.rule}`}>
             {s.focus.map((f) => (
               <li key={f} className={`flex items-center gap-3 border-b py-2.5 font-sans text-sm ${t.rule}`}>

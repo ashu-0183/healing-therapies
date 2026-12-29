@@ -1,13 +1,15 @@
+import POSTS from "./blogs.json";
+
 const img = (name) => `${process.env.PUBLIC_URL || ""}/images/${name}`;
 
-// [PLACEHOLDER] Fill these in when ready. Numbers: digits only with country code, e.g. "919812345678".
+// WhatsApp assumed to be the same as the phone number. Digits only with country code.
 export const CONTACT = {
-  whatsappNumber: "",
-  phoneNumber: "",
-  email: "",
-  address: "",
-  hours: "",
-  mapEmbedUrl: "",
+  whatsappNumber: "919773986181",
+  phoneDisplay: "+91 97739 86181",
+  phoneTel: "+919773986181",
+  address: "Purvanchal Royal Park, Sector 137, Noida",
+  hours: "9 AM to 7:30 PM",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Purvanchal%20Royal%20Park%2C%20Sector%20137%2C%20Noida",
 };
 
 export const LOGO_PNG =
@@ -22,6 +24,7 @@ export const NAV = [
   { id: "therapies", label: "Therapies" },
   { id: "process", label: "Process" },
   { id: "why", label: "Why Us" },
+  { id: "gallery", label: "Gallery" },
   { id: "resources", label: "Resources" },
   { id: "booking", label: "Contact" },
 ];
@@ -38,7 +41,7 @@ export const HERO = {
     "Sometimes, the answers we seek are not outside us. They begin with understanding our thoughts, emotions, beliefs and behavioural patterns.",
     "At Healing Therapies, we provide a supportive space to explore personal challenges, develop a healthier mindset and work towards greater emotional balance.",
   ],
-  trust: ["18 Years of Experience", "Personalised Sessions", "Online & In-Person Consultations"],
+  trust: ["18 Years of Experience", "Personalised Sessions", "In-Person & Online Consultations"],
   image: img("hero-calm.jpg"),
 };
 
@@ -87,6 +90,11 @@ export const ABOUT = {
   ],
   quote: "Do what you can, with what you have, where you are.",
   quoteImage: img("leaf-shadow.jpg"),
+  slides: [
+    { src: img("namrata/namrata-1.jpg"), alt: "Namrata, Trainer, Therapist and Transformational Coach", caption: "Namrata — Trainer, Therapist & Coach", pos: "50% 22%" },
+    { src: img("namrata/namrata-2.jpg"), alt: "Namrata listening and taking notes during a session", caption: "Personalised, one-to-one sessions", pos: "60% 28%" },
+    { src: img("namrata/namrata-3.jpg"), alt: "Namrata in a calm consultation with a client", caption: "A respectful, non-judgmental space", pos: "50% 30%" },
+  ],
 };
 
 export const SERVICES = [
@@ -212,39 +220,67 @@ export const WHY = [
   "Professional corporate training experience.",
   "Media presence and public engagement.",
   "NLP and Reiki expertise under one platform.",
-  "Online and in-person session options.",
+  "In-person and online session options.",
   "Respectful, confidential and non-judgmental environment.",
 ];
 
 export const CERTIFICATES = [
-  { id: "reiki", title: "Reiki Master Certificate", image: "" },
-  { id: "nlp", title: "NLP Practitioner Certificate", image: "" },
+  { id: "reiki", title: "Reiki Master", detail: "Usui Shiki Ryoho · Spiritual Education and Healing Centre, Delhi · 2016", src: img("certificates/reiki-master.jpg"), alt: "Reiki Master certificate awarded to Namrata", ratio: "aspect-[1061/1500]", span: "col-span-2" },
+  { id: "nlp", title: "NLP Practitioner", detail: "Atmabhan Academy · 2017", src: img("certificates/nlp-practitioner.jpg"), alt: "NLP Practitioner certificate awarded to Namrata", ratio: "aspect-[1500/1061]", span: "col-span-3" },
 ];
 
 export const STORIES = {
   title: "Success Stories",
   note: "Client feedback and experiences, published with consent.",
-  items: [],
+  items: [
+    {
+      name: "Pragati Jain",
+      detail: "San Francisco",
+      quote:
+        "I had a very good experience with having sessions with you. The things and tools that you suggested are helping me and it also increased my confidence to some extent. I understood the value of positive affirmations and that helped me as well. I am really grateful for you, you were and are always there whenever I need you and your prompt replies and availability whenever I needed you was very helpful as well. Another thing, you always guided without any judgment or without giving any right or wrong because there is no right and wrong. Thanks for the sessions whenever I needed them.",
+    },
+    {
+      name: "Isha",
+      detail: "IT Professional, Noida",
+      quote:
+        "Hey, I’m really glad a friend recommended you to me, Mrs. Namrata. Even in just one visit, I felt so heard, comfortable and understood. Your spiritual approach really helped me look within, and I genuinely felt lighter after talking to you. Thank you so much for listening to me. I would definitely recommend you to my friends and family who feel they need the right guidance.",
+    },
+    {
+      name: "Rashi Gaur",
+      detail: "Magazine Editor, Singapore",
+      quote:
+        "OMG! After your session, I called her. She didn’t receive. And then I called up other friend who doesn’t smoke but because I wanted to. And I was stunned to find out that my smoke packet wasn’t there. I literally got goosebumps.",
+    },
+    {
+      name: "Pooja",
+      detail: "IT Professional, Pune",
+      quote:
+        "Namrata’s NLP healing has had a remarkable impact on both my professional mindset and personal well-being. In a demanding corporate environment, it is easy to lose momentum — she helped me reframe my approach, stay consistently motivated, and navigate challenges with greater emotional steadiness. She is an empathetic, insightful practitioner, and I strongly recommend her to anyone seeking both mental clarity and emotional resilience.",
+    },
+    {
+      name: "Ashwariya Doval",
+      detail: "IIT Roorkee",
+      quote:
+        "Namrata’s healing therapy has brought tremendous relief to my mother, who had been struggling with knee pain for a long time. Throughout the sessions, she was incredibly patient, caring, and attentive to my mother’s comfort. Her guidance not only eased the physical discomfort but also brought renewed hope and positivity back into my mother’s daily life. I am truly grateful for her support and would wholeheartedly recommend her to anyone dealing with chronic pain or seeking gentle, effective healing.",
+    },
+  ],
 };
 
-export const BLOGS = [
-  { id: "b1", tag: "NLP Healing", title: "", image: img("blog-1.jpg") },
-  { id: "b2", tag: "Reiki Healing", title: "", image: img("blog-2.jpg") },
-  { id: "b3", tag: "Emotional Wellness", title: "", image: img("blog-3.jpg") },
-];
+export const BLOG_POSTS = POSTS.map((p) => ({ ...p, image: img(p.image) }));
 
 export const PROFILE = {
   name: "Namrata",
   roles: ["Trainer", "Therapist", "Transformational Coach"],
   bio: "Her approach combines behavioural understanding, structured Healing and holistic wellness practices.",
-  portrait: "",
+  portrait: img("namrata/namrata-1.jpg"),
+  portraitPos: "48% 20%",
   facts: [
     { k: "Experience", v: "18 years" },
     { k: "Certifications", v: "Certified Reiki Master & NLP Practitioner" },
     { k: "Corporate", v: "Former Training Manager, multinational financial institutions" },
     { k: "Media", v: "Panel Psychologist with NDTV · 50+ TV programmes" },
-    { k: "Sessions", v: "Online & In-Person" },
-    { k: "Registration no.", v: "", placeholder: true },
+    { k: "Author", v: "", placeholder: true, hint: "[PLACEHOLDER — book title]" },
+    { k: "Sessions", v: "In-Person (Sector 137, Noida) & Online" },
     { k: "Awards", v: "", placeholder: true },
   ],
 };
@@ -255,4 +291,16 @@ export const JOURNEY = {
   text: "Whether you want to understand your thought patterns, work on your confidence, explore Reiki or simply dedicate time to yourself, we are here to help you take the first step.",
   ask: "Book your personal consultation with Namrata.",
   image: img("journey.jpg"),
+  imageAlt: "A sunlit path winding through green hills at sunrise",
 };
+
+const GALLERY_ORDER = [7, 2, 3, 1, 4, 6, 9, 12, 5, 8, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20];
+const TOP_FOCUS = [2, 3, 4, 5, 8, 16];
+export const GALLERY = GALLERY_ORDER.map((n, i) => ({
+  src: img(`gallery/g-${String(n).padStart(2, "0")}.jpg`),
+  alt: `Namrata at a workshop or community session — photo ${i + 1}`,
+  pos: TOP_FOCUS.includes(n) ? "50% 22%" : "50% 45%",
+}));
+
+export const DISCLAIMER =
+  "Reiki and NLP sessions are complementary wellness practices and are not a substitute for medical or psychiatric care. If you are in crisis or need medical advice, please contact a qualified professional or local emergency services.";
