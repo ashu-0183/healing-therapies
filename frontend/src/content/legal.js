@@ -208,7 +208,7 @@ export const LEGAL = {
       },
       {
         h: "Governing law",
-        p: ["These terms are governed by the laws of India. Courts at [PLACEHOLDER \u2014 city / district for jurisdiction] will have jurisdiction over any dispute."],
+        p: ["These terms are governed by the laws of India. Any dispute arising from these terms or your use of this website will be subject to the exclusive jurisdiction of the courts in Noida, India."],
       },
       {
         h: "Contact",
