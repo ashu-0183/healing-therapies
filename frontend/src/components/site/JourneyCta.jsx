@@ -50,7 +50,7 @@ export const JourneyCta = () => {
             <circle cx="100" cy="100" r="96" fill="none" stroke="#CFD8D5" strokeOpacity="0.45" strokeWidth="2" strokeDasharray="1 7" />
           </motion.svg>
           <div className="relative aspect-square overflow-hidden rounded-full border-[10px] border-teal">
-            <motion.img src={JOURNEY.image} alt="Moss-covered stone lantern in soft light" style={{ y, scale: 1.3 }} className="h-full w-full object-cover" loading="lazy" />
+            <motion.img src={JOURNEY.image} alt={JOURNEY.imageAlt} style={{ y, scale: 1.3 }} className="h-full w-full object-cover" loading="lazy" />
           </div>
         </div>
       </div>

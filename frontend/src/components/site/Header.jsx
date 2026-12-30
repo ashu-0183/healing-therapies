@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { NAV } from "@/content/site";
-import { scrollToId, getLenis } from "@/lib/scroll";
+import { getLenis } from "@/lib/scroll";
+import { useGoTo } from "@/lib/nav";
 import { LogoMark, Wordmark } from "./Brand";
 import { EASE } from "./motion";
 
@@ -56,7 +57,7 @@ export const Header = ({ visible }) => {
   const [solid, setSolid] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
-
+  const goTo = useGoTo();
   useMotionValueEvent(scrollY, "change", (v) => {
     const prev = scrollY.getPrevious() ?? 0;
     setSolid(v > 40);
@@ -73,7 +74,7 @@ export const Header = ({ visible }) => {
 
   const go = (id) => {
     setOpen(false);
-    setTimeout(() => scrollToId(id), open ? 350 : 0);
+    setTimeout(() => goTo(id), open ? 350 : 0);
   };
 
   return (

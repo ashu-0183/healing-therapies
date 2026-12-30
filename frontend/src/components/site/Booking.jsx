@@ -5,9 +5,8 @@ import { SESSION_TYPES } from "@/content/site";
 import { buildBookingMessage, waLink } from "@/lib/whatsapp";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Eyebrow, MaskTitle, Reveal } from "./motion";
-import { ContactDetails } from "./ContactDetails";
 
-const MODES = ["Online", "In-Person"];
+const MODES = ["In-Person", "Online"];
 const TIMES = ["Morning", "Afternoon", "Evening"];
 const today = () => new Date().toISOString().slice(0, 10);
 const fieldCls =
@@ -15,7 +14,7 @@ const fieldCls =
 
 const Field = ({ label, error, children, className = "" }) => (
   <label className={`block ${className}`}>
-    <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-teal">{label}</span>
+    <span className="font-mono text-xs uppercase tracking-[0.2em] text-teal">{label}</span>
     {children}
     {error && <span className="mt-1.5 block font-sans text-xs text-[#9B2C2C]" data-testid="booking-field-error">{error}</span>}
   </label>
@@ -23,7 +22,7 @@ const Field = ({ label, error, children, className = "" }) => (
 
 const Chips = ({ items, onRemove }) => (
   <div data-testid="booking-challenge-chips" className="sm:col-span-2">
-    <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-teal">From your check-in</span>
+    <span className="font-mono text-xs uppercase tracking-[0.2em] text-teal">From your check-in</span>
     <div className="mt-3 flex flex-wrap gap-2">
       {items.map((c) => (
         <button type="button" key={c} onClick={() => onRemove(c)} className="flex items-center gap-1.5 rounded-full bg-ivory px-3 py-1.5 font-sans text-xs text-forest transition-colors hover:bg-sage">
@@ -35,7 +34,7 @@ const Chips = ({ items, onRemove }) => (
 );
 
 export const Booking = ({ sessionType, setSessionType, challenges, onToggleChallenge }) => {
-  const [f, setF] = useState({ name: "", contact: "", mode: "Online", date: "", time: "", notes: "" });
+  const [f, setF] = useState({ name: "", contact: "", mode: "In-Person", date: "", time: "", notes: "" });
   const [errors, setErrors] = useState({});
   const set = (k) => (e) => setF((p) => ({ ...p, [k]: e.target.value }));
 
@@ -55,14 +54,13 @@ export const Booking = ({ sessionType, setSessionType, challenges, onToggleChall
     <section id="booking" data-testid="booking-contact-section" className="bg-ivory py-24 lg:py-36">
       <div className="mx-auto grid max-w-[1440px] grid-cols-1 gap-16 px-5 sm:px-8 lg:grid-cols-12 lg:gap-12 lg:px-12">
         <div className="lg:col-span-5">
-          <Eyebrow index="08" label="Book & contact" />
+          <Eyebrow index="09" label="Book a session" />
           <MaskTitle lines={["Book Your", "Session"]} className="mt-6 font-serif text-[2.6rem] font-light leading-[1.02] tracking-[-0.015em] text-forest sm:text-6xl lg:text-7xl" lineClassName="[&:last-child]:italic" />
           <Reveal delay={0.1}>
             <p className="mt-6 max-w-md font-sans text-[15px] leading-relaxed text-ink">
-              Fill in a few details and WhatsApp opens with your message ready to send to Healing Therapies. Nothing is stored on this website.
+              Choose an in-person session or an online one. Fill in a few details and WhatsApp opens with your message ready to send to Healing Therapies. Nothing is stored on this website.
             </p>
           </Reveal>
-          <ContactDetails />
         </div>
 
         <Reveal className="lg:col-span-7" delay={0.1}>
@@ -88,7 +86,7 @@ export const Booking = ({ sessionType, setSessionType, challenges, onToggleChall
               </Select>
             </Field>
             <div className="sm:col-span-2">
-              <span className="block font-mono text-[11px] uppercase tracking-[0.2em] text-teal">Mode</span>
+              <span className="block font-mono text-xs uppercase tracking-[0.2em] text-teal">Mode</span>
               <div className="mt-3 inline-flex rounded-full bg-ivory p-1" role="radiogroup" aria-label="Session mode">
                 {MODES.map((m) => (
                   <button
@@ -109,7 +107,7 @@ export const Booking = ({ sessionType, setSessionType, challenges, onToggleChall
               <input data-testid="booking-date-input" type="date" min={today()} value={f.date} onChange={set("date")} className={`${fieldCls} min-h-[50px]`} />
             </Field>
             <div>
-              <span className="block font-mono text-[11px] uppercase tracking-[0.2em] text-teal">Preferred time</span>
+              <span className="block font-mono text-xs uppercase tracking-[0.2em] text-teal">Preferred time</span>
               <div className="mt-3 flex flex-wrap gap-2">
                 {TIMES.map((t) => (
                   <button

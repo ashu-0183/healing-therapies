@@ -39,7 +39,7 @@ export const MaskTitle = ({ lines, as = "h2", className = "", lineClassName = ""
 
 export const Eyebrow = ({ index, label, tone = "light", className = "" }) => (
   <div
-    className={`flex items-center gap-3 font-mono text-[11px] sm:text-xs uppercase tracking-[0.24em] ${
+    className={`flex items-center gap-3 font-mono text-xs sm:text-[13px] uppercase tracking-[0.24em] ${
       tone === "dark" ? "text-sage" : "text-teal"
     } ${className}`}
   >

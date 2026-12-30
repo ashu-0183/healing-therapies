@@ -70,6 +70,26 @@ PROJECT: Healing Therapies website (NLP healing, Reiki healing, and emotional we
 - Added `<meta name="color-scheme" content="only light">` + `color-scheme: only light` on html/:root/form controls so Chrome/Edge/Opera auto-dark no longer repaints the site (verified with forced-dark Chromium at 390 and 1440)
 - Known limit: Samsung Internet's own "dark mode for websites" can still repaint pages; only the visitor can turn it off
 
+## Update (2026-12-29) — feedback round 1.1 (zip: changes xlsx, testimonials, blogs, images, certificates)
+- Contact: phone +91 97739 86181 (also used as WhatsApp — ASSUMED), address Purvanchal Royal Park, Sector 137, Noida, hours 9 AM–7:30 PM; email removed; shown in footer only (booking left column now just intro + form)
+- In-person emphasised first everywhere (trust strip, hero labels, booking default, Why Us, profile, meta/JSON-LD)
+- Hero eyebrow larger on mobile; all mono labels raised to ≥12px
+- About: 3 Namrata photos in auto/drag slider (AboutSlider.jsx); Profile portrait = namrata-1; registration no. removed; Author [PLACEHOLDER — book title] added
+- Certificates (Reiki 2016, NLP 2017 — NLP rotated upright) shown with lightbox
+- New Gallery section (06): 8-tile aligned bento + lightbox of all 20 photos (HEIC converted)
+- Success Stories: 5 testimonials slider (minor typo fixes: "OMG! After", "called")
+- Blogs: 3 articles parsed from docx → src/content/blogs.json, routed pages /blog/:slug (TOC, progress bar, drop cap, table, disclaimer, CTA, keep reading). "Website: healingtherapies.in" lines dropped
+- Privacy Policy & Terms pages drafted (src/content/legal.js) — fees, cancellation, jurisdiction are [PLACEHOLDER]; needs legal review
+- Disclaimer added to footer on every page; Journey image replaced (sunlit path)
+- Routing: react-router BrowserRouter; GitHub Pages deep links via scripts/static-routes.js (workflow step) + 404.html; sitemap updated
+- Bug fixed: lightbox invisible layer stuck after image change (removed exit animation)
+- Note: Reiki blog says "more than 15 years" vs site "18 years" — left as written, flagged to user
+
+## Update (2026-12-30) — "Missing in website" doc
+- Profile: Author “Life – A date with Myself”; Award: Nari Shakti Samman by the UP Government
+- Terms: 05 Fees & payment (advance payment, non-refundable) and 06 Cancellation & rescheduling (24h reschedule once, no-shows forfeit, late arrivals end on time, practitioner cancellations → new slot or credit/refund); booking + late-arrival lines aligned
+- Only remaining placeholder: court city/district in Terms "Governing law"
+
 ## Backlog
 - P0: Real WhatsApp/phone/email/address/hours; Namrata portrait; certificate images
 - P1: Real blog articles (from /Blogs) with article pages; success stories (with consent); Google Maps embed

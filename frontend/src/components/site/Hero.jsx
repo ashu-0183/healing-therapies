@@ -71,10 +71,10 @@ const HeroVisual = ({ ready }) => {
           className="h-full w-full object-cover object-[70%_center]"
         />
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_70%_30%,rgba(242,239,234,0.0),rgba(23,48,46,0.38))]" />
-        <div className="absolute inset-x-6 bottom-6 flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.22em] text-ivory" style={{ transform: "translateZ(40px)" }}>
-          <span>Online</span>
-          <span className="h-px flex-1 mx-3 bg-ivory/50" />
+        <div className="absolute inset-x-6 bottom-6 flex items-center justify-between font-mono text-xs uppercase tracking-[0.22em] text-ivory" style={{ transform: "translateZ(40px)" }}>
           <span>In-Person</span>
+          <span className="h-px flex-1 mx-3 bg-ivory/50" />
+          <span>Online</span>
         </div>
       </motion.div>
       <motion.div variants={fade} custom={1.1} initial="hidden" animate={ready ? "show" : "hidden"}>
@@ -95,7 +95,7 @@ export const Hero = ({ ready }) => {
       </svg>
       <div className="relative mx-auto grid max-w-[1440px] grid-cols-1 gap-14 px-5 pb-16 sm:px-8 lg:grid-cols-12 lg:gap-10 lg:px-12 lg:pb-20">
         <div className="lg:col-span-7 lg:pt-10">
-          <motion.p variants={fade} custom={0.05} initial="hidden" animate={state} className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.26em] text-teal sm:text-xs">
+          <motion.p variants={fade} custom={0.05} initial="hidden" animate={state} className="flex items-center gap-3 font-mono text-[13px] uppercase tracking-[0.16em] text-teal sm:text-sm sm:tracking-[0.22em]">
             <span className="h-2 w-2 rounded-full bg-teal" /> {HERO.eyebrow}
           </motion.p>
           <h1 data-testid="hero-heading" className="mt-7 font-serif text-[2.7rem] font-light leading-[0.98] tracking-[-0.02em] text-forest sm:text-6xl lg:text-7xl xl:text-[5.6rem]">
@@ -151,7 +151,7 @@ export const Hero = ({ ready }) => {
         <div className="mx-auto grid max-w-[1440px] grid-cols-1 divide-y divide-forest/10 px-5 sm:grid-cols-3 sm:divide-x sm:divide-y-0 sm:px-8 lg:px-12">
           {HERO.trust.map((t, i) => (
             <div key={t} className="flex items-center gap-4 py-4 sm:justify-center sm:py-6">
-              <span className="font-mono text-[11px] text-teal">0{i + 1}</span>
+              <span className="font-mono text-xs text-teal">0{i + 1}</span>
               <span className="font-serif text-xl text-forest lg:text-2xl">{t}</span>
             </div>
           ))}

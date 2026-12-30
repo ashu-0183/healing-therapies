@@ -12,10 +12,10 @@ export const FloatingContact = ({ visible }) => (
     animate={visible ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
     transition={{ duration: 0.8, ease: EASE, delay: 0.6 }}
   >
-    {CONTACT.phoneNumber && (
+    {CONTACT.phoneTel && (
       <a
         data-testid="floating-call-btn"
-        href={`tel:${CONTACT.phoneNumber}`}
+        href={`tel:${CONTACT.phoneTel}`}
         aria-label="Call Healing Therapies"
         className="flex h-12 w-12 items-center justify-center rounded-full bg-ivory text-forest shadow-[0_12px_30px_-10px_rgba(23,48,46,0.5)] transition-transform duration-300 hover:-translate-y-0.5"
       >
