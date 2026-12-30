@@ -2,7 +2,7 @@
   "name": "frontend",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://ashu-0183.github.io/healing-therapies",
+  "homepage": "https://healingtherapy.in",
   "dependencies": {
     "@hookform/resolvers": "5.4.0",
     "@radix-ui/react-accordion": "1.2.8",
