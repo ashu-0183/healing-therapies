@@ -145,18 +145,25 @@ export const LEGAL = {
       {
         h: "Booking and appointments",
         list: [
-          "A request sent through WhatsApp, phone or the booking form is confirmed only once we confirm the date and time with you.",
-          "Please arrive on time for in-person sessions, or join on time for online sessions. Late arrival may shorten the session.",
+          "A request sent through WhatsApp, phone or the booking form is confirmed only once we confirm the date and time with you and payment is received (see Fees and payment).",
+          "Please arrive on time for in-person sessions, or join on time for online sessions. Late arrivals will still conclude at the originally scheduled end time.",
           "Please share any relevant health information and your comfort preferences, including preferences about touch during Reiki, before the session begins.",
         ],
       },
       {
         h: "Fees and payment",
-        p: ["[PLACEHOLDER \u2014 session fees, packages and accepted payment methods.]"],
+        list: [
+          "Advance payment requirement: Full payment for all therapy sessions, consultations, workshops, and courses must be made in advance prior to the commencement of the session or access to course materials. Bookings and registrations are only confirmed upon successful receipt of payment.",
+          "Refund policy: All payments are strictly non-refundable, unless otherwise explicitly stated in a specific course’s or program’s individual refund policy.",
+        ],
       },
       {
         h: "Cancellations and rescheduling",
-        p: ["[PLACEHOLDER \u2014 notice period for cancelling or rescheduling, and any refund policy.]"],
+        list: [
+          "Client-initiated rescheduling: Sessions may be rescheduled once without penalty, provided at least 24 hours’ prior notice is given. Requests made within less than 24 hours of the scheduled time may not be eligible for rescheduling.",
+          "No-shows and late arrivals: Failure to attend a scheduled session without prior notice (“no-show”) will result in the forfeiture of the session fee. Late arrivals will still conclude at the originally scheduled end time.",
+          "Practitioner-initiated cancellations: In the rare event that a session or course is cancelled or rescheduled by us, you will be offered an alternative time slot at no additional cost, or a full credit/refund.",
+        ],
       },
       {
         h: "Online sessions",
