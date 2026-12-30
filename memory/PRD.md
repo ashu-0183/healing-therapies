@@ -85,6 +85,11 @@ PROJECT: Healing Therapies website (NLP healing, Reiki healing, and emotional we
 - Bug fixed: lightbox invisible layer stuck after image change (removed exit animation)
 - Note: Reiki blog says "more than 15 years" vs site "18 years" — left as written, flagged to user
 
+## Update (2026-12-30) — "Missing in website" doc
+- Profile: Author “Life – A date with Myself”; Award: Nari Shakti Samman by the UP Government
+- Terms: 05 Fees & payment (advance payment, non-refundable) and 06 Cancellation & rescheduling (24h reschedule once, no-shows forfeit, late arrivals end on time, practitioner cancellations → new slot or credit/refund); booking + late-arrival lines aligned
+- Only remaining placeholder: court city/district in Terms "Governing law"
+
 ## Backlog
 - P0: Real WhatsApp/phone/email/address/hours; Namrata portrait; certificate images
 - P1: Real blog articles (from /Blogs) with article pages; success stories (with consent); Google Maps embed

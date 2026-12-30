@@ -279,9 +279,9 @@ export const PROFILE = {
     { k: "Certifications", v: "Certified Reiki Master & NLP Practitioner" },
     { k: "Corporate", v: "Former Training Manager, multinational financial institutions" },
     { k: "Media", v: "Panel Psychologist with NDTV · 50+ TV programmes" },
-    { k: "Author", v: "", placeholder: true, hint: "[PLACEHOLDER — book title]" },
+    { k: "Author", v: "“Life – A date with Myself”" },
     { k: "Sessions", v: "In-Person (Sector 137, Noida) & Online" },
-    { k: "Awards", v: "", placeholder: true },
+    { k: "Awards", v: "Nari Shakti Samman by the UP Government" },
   ],
 };
 
