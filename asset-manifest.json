@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/healing-therapies/static/css/main.9b2393a0.css",
-    "main.js": "/healing-therapies/static/js/main.65a6b88c.js",
-    "index.html": "/healing-therapies/index.html",
-    "main.9b2393a0.css.map": "/healing-therapies/static/css/main.9b2393a0.css.map",
-    "main.65a6b88c.js.map": "/healing-therapies/static/js/main.65a6b88c.js.map"
+    "main.css": "/static/css/main.9b2393a0.css",
+    "main.js": "/static/js/main.b9a01226.js",
+    "index.html": "/index.html",
+    "main.9b2393a0.css.map": "/static/css/main.9b2393a0.css.map",
+    "main.b9a01226.js.map": "/static/js/main.b9a01226.js.map"
   },
   "entrypoints": [
     "static/css/main.9b2393a0.css",
-    "static/js/main.65a6b88c.js"
+    "static/js/main.b9a01226.js"
   ]
 }
